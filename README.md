@@ -3,8 +3,8 @@
 Systems and DevOps engineer with 10+ years in IT infrastructure. I run production workloads on AWS and build the pipelines that deploy them.
 
 ## What I work with
-- **Cloud:** AWS (ECS Fargate, EC2, VPC, ELB, RDS, Route 53, CloudWatch)
-- **Infrastructure as code:** Terraform, including reusable modules
+- **Cloud:** AWS (ECS Fargate, EC2, VPC, ELB, RDS, Route 53, CloudWatch), Azure
+- **Infrastructure as code:** Terraform
 - **CI/CD:** Azure DevOps, Jenkins, TeamCity, Octopus Deploy
 - **Artifacts and security:** JFrog Artifactory, JFrog Xray image scanning, Cyber Essentials
 - **Scripting:** Bash, PowerShell
@@ -17,7 +17,7 @@ Systems and DevOps engineer with 10+ years in IT infrastructure. I run productio
 - Before DevOps: 7 years as a Senior Systems Engineer on Windows and Linux servers, networks and firewalls
 
 ## Projects
-- *AWS ECS Fargate platform* (Terraform, GitHub Actions, security scans)
+- *AWS ECS Fargate platform* (Terraform, security scans)
 
 ## Contact
 LinkedIn: https://www.linkedin.com/in/elviee/
